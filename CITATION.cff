@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "fpudirect for C++"
+version: 1.0.0
+date-released: 2026-12-11
+license: MIT
+repository-code: "https://github.com/KingsleyTechie/fpudirect-cpp"
+authors:
+  - family-names: Ndeekor
+    given-names: Clement Barisua
+    affiliation: "Department of Computer Science, University of Port Harcourt"
+  - family-names: Ugwumba
+    given-names: Nnaemeka Kingsley
+    affiliation: "Department of Computer Science, University of Port Harcourt"
+keywords:
+  - floating point unit
+  - C++
+  - IEEE 754
+  - rounding mode
+  - interval arithmetic
+  - AVX512
+  - x87
+preferred-citation:
+  type: article
+  title: "Reaching the Floating Point Unit from C++: Standard Environment Functions, Inline Assembly and AVX512 Static Rounding under GCC and Clang, with Guaranteed Bounds for Clinical Formulas"
+  authors:
+    - family-names: Ndeekor
+      given-names: Clement Barisua
+    - family-names: Ugwumba
+      given-names: Nnaemeka Kingsley
+  institution:
+    name: "Department of Computer Science, University of Port Harcourt"
+  year: 2026

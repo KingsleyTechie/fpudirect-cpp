@@ -1,0 +1,15 @@
+build/
+build-*/
+cmake-build-*/
+*.o
+*.a
+*.so
+compile_commands.json
+paper/build/
+paper/data/
+paper/results/*.bin
+.vscode/
+.idea/
+.cache/
+*.swp
+.DS_Store
