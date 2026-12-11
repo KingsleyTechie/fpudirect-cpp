@@ -1,0 +1,6 @@
+default,normal,0.696,1.500000e-294
+default,subnormal,40.706,1.500000e-304
+default,likelihood_105,1.000000e-315,flags=32
+ftz_daz,normal,0.647,1.500000e-294
+ftz_daz,subnormal,0.670,0.000000e+00
+ftz_daz,likelihood_105,0.000000e+00,flags=30
